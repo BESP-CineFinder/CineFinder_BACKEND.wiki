@@ -7,7 +7,7 @@
 - 🖥️ [Figma](https://www.figma.com/design/8gI3hQmJxjiRbLV01CVkWO/%EB%A9%94%EC%9D%B8?node-id=0-1&p=f&t=PEugHcGTnS9vplSg-0)
 - 🧾 [KMDB API 명세서](https://github.com/BESP-CineFinder/CineFinder_BACKEND/wiki/KMDB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - 🤖 [테이블 명세서](https://docs.google.com/spreadsheets/d/1Nd_LN3lRZGwBrVWwdwrM8rzEIfyO9Hr1K7_m1bdUgeM/edit?usp=sharing)
-- 🌏 [공통응답 예외 처리 가이드라인]()
+- 🌏 [영화관 별 API 크롤링 명세서](https://github.com/BESP-CineFinder/CineFinder_BACKEND/wiki/%EC%98%81%ED%99%94%EA%B4%80-%EB%B3%84-%ED%81%AC%EB%A1%A4%EB%A7%81-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 💡 Useful Links
 
