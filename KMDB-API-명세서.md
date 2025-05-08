@@ -36,7 +36,7 @@ plot | STRING | ❌ | 줄거리 검색어 | 괴물
 ## 출력 형태
 
 | 필드명             | 설명               | 출력 예시 |
-|--------|--------|----------------|
+|--|--|--|
 | `movieId`, `movieSeq` | 고유 식별자         |           |
 | `title`, `titleEng`, `titleOrg` | 영화 제목 (한글/영문/원제) |           |
 | `directorNm`     | 감독명             | "directors": {"director": [{"directorNm": "황병국","directorEnNm": "Hwang Byeong-gug","directorId": "00022729"}]}|
