@@ -37,16 +37,16 @@ plot | STRING | ❌ | 줄거리 검색어 | 괴물
 
  필드명 | 설명 | 출력 예시 
 -- | -- | --
- `movieId`, `movieSeq` | 고유 식별자 |           
- `title`, `titleEng`, `titleOrg` | 영화 제목 (한글/영문/원제) |           
+ `movieId`, `movieSeq` | 고유 식별자 |
+ `title`, `titleEng`, `titleOrg` | 영화 제목 (한글/영문/원제) |
  `directorNm` | 감독명 | "directors": {"director": [{"directorNm": "황병국","directorEnNm": "Hwang Byeong-gug","directorId": "00022729"}]}
  `actorNm` | 배우명 | "actors": {"actor": [{"actorNm": "강하늘","actorEnNm": "Kim Ha-neul","actorId": "00154359"},{"actorNm": "유해진","actorEnNm": "Yoo Hae-jin","actorId": "00013060"} ]}
  `nation`, `company`, `prodYear` | 제작국가, 제작사, 제작년도 | "nation":"대한민국", "company":"하이브미디어코프" 
  `genre`, `type`, `use` | 장르, 유형, 용도 | "genre":"드라마,액션,범죄", "type":"극영화", "use":"극장용" 
- `rating`, `ratingGrade`, `ratedYn` | 관람 등급, 심의 여부 | "ratings": {"rating": [{"ratingMain": "Y",<br>      "ratingDate": "20250325",<br>      "ratingNo": "2025-MF00728","ratingGrade": " 청소년 관람불가 ","releaseDate": "20250416","runtime": "123"}  ]} 
- `runtime`, `releaseDate`, `plot` | 상영시간, 개봉일, 줄거리 | "runtime":"123","plots": {"plot": [{"plotLang": "한국어", "plotText": "대한민국 마약 수사의 뒷거래..."}  ]} 
+ `rating`, `ratingGrade`, `ratedYn` | 관람 등급, 심의 여부 | "ratings": {"rating": [{"ratingMain": "Y","ratingDate": "20250325","ratingNo": "2025-MF00728","ratingGrade": " 청소년 관람불가 ","releaseDate": "20250416","runtime": "123"}  ]}
+ `runtime`, `releaseDate`, `plot` | 상영시간, 개봉일, 줄거리 | "runtime":"123","plots": {"plot": [{"plotLang": "한국어", "plotText": "대한민국 마약 수사의 뒷거래..."}  ]}
  `posterUrl`, `stillUrl`| 이미지 URL | (구분자: \| \) "posters": "http://...tn_DPK023690.jpg\|\http://...tn_DPK023722.jpg","stlls":"http://...tn_DST880497.jpg\|\http://...tn_DST883156.jpg" 
- `kmdbUrl` | 상세 페이지 URL |   
+ `kmdbUrl` | 상세 페이지 URL |
  `vodUrl` | 예고편 영상 URL | "vods": {  "vod": [{ "vodClass": "야당", "vodUrl": "https://..." },...]}
 
 
